@@ -746,7 +746,7 @@
 
     <!-- فاتورة الاشتراك، المدفوعات، رواء لينك -->
     <div class="row-group">
-      <div class="grid-3">
+      <div class="grid-2">
 
         <a class="card" id="subscription-invoice" href="https://fyousef-2023.github.io/Invoice/" target="_blank" rel="noopener">
           <div class="card-top">
@@ -770,6 +770,14 @@
           </div>
         </div>
 
+      </div>
+    </div>
+
+    <!-- تكاملات خارجية -->
+    <div class="row-group" id="external-integrations">
+      <div class="row-label">تكاملات خارجية</div>
+      <div class="grid-3">
+
         <a class="card" id="rewaa-link" href="https://fyousef-2023.github.io/RewaaLink/" target="_blank" rel="noopener">
           <div class="card-top">
             <div class="card-icon">🔗</div>
@@ -780,13 +788,6 @@
           <div class="card-url">fyousef-2023.github.io/RewaaLink</div>
         </a>
 
-      </div>
-    </div>
-
-    <!-- Grubtech -->
-    <div class="row-group">
-      <div class="grid-1">
-
         <a class="card" id="grubtech-csm-guide" href="https://fyousef-2023.github.io/Grubtech_CSM_Guide/" target="_blank" rel="noopener">
           <div class="card-top">
             <div class="card-icon">🍽️</div>
@@ -795,6 +796,16 @@
           <div class="card-title">دليل عملاء Grubtech<span class="en">Grubtech CSM Guide</span></div>
           <div class="card-desc">دليل التعامل مع عملاء Grubtech واحتياجاتهم الخاصة — كيف تخدمهم صح.</div>
           <div class="card-url">fyousef-2023.github.io/Grubtech_CSM_Guide</div>
+        </a>
+
+        <a class="card" id="zatca-integration-guide" href="https://fyousef-2023.github.io/ZATCA-Integration-Guide/" target="_blank" rel="noopener">
+          <div class="card-top">
+            <div class="card-icon">🏛️</div>
+            <div class="card-go">افتح ↖</div>
+          <button type="button" class="card-link-btn" onclick="return copyCardLink(event,'zatca-integration-guide')" aria-label="نسخ رابط البطاقة" title="نسخ رابط البطاقة">🔗</button></div>
+          <div class="card-title">الربط مع هيئة الزكاة<span class="en">ZATCA Integration Guide</span></div>
+          <div class="card-desc">دليل خطوات ربط حساب العميل في رِواء بمنصة فاتورة (ZATCA) للمرحلة الثانية من الفوترة الإلكترونية — المتطلبات، كود التحقق، وخطوات الربط.</div>
+          <div class="card-url">fyousef-2023.github.io/ZATCA-Integration-Guide</div>
         </a>
 
       </div>
@@ -966,16 +977,6 @@
     <div class="row-group" id="other-knowledge-resources">
       <div class="row-label">بقية المصادر المعرفية</div>
       <div class="grid">
-
-        <a class="card" id="zatca-integration-guide" href="https://fyousef-2023.github.io/ZATCA-Integration-Guide/" target="_blank" rel="noopener">
-          <div class="card-top">
-            <div class="card-icon">🔗</div>
-            <div class="card-go">افتح ↖</div>
-          <button type="button" class="card-link-btn" onclick="return copyCardLink(event,'zatca-integration-guide')" aria-label="نسخ رابط البطاقة" title="نسخ رابط البطاقة">🔗</button></div>
-          <div class="card-title">الربط مع هيئة الزكاة<span class="en">ZATCA Integration Guide</span></div>
-          <div class="card-desc">دليل خطوات ربط حساب العميل في رِواء بمنصة فاتورة (ZATCA) للمرحلة الثانية من الفوترة الإلكترونية — المتطلبات، كود التحقق، وخطوات الربط.</div>
-          <div class="card-url">fyousef-2023.github.io/ZATCA-Integration-Guide</div>
-        </a>
 
         <a class="card" id="rewaa-help-center" href="https://help.rewaa.com/ar-SA" target="_blank" rel="noopener">
           <div class="card-top">
@@ -1275,8 +1276,17 @@
           <a class="side-nav-item" href="#devices">الأجهزة</a>
           <a class="side-nav-item" href="#payments">المدفوعات</a>
           <a class="side-nav-item" href="#subscription-invoice">فاتورة الاشتراك</a>
-          <a class="side-nav-item" href="#grubtech-csm-guide">دليل عملاء Grubtech</a>
+        </div>
+      </div>
+      <div class="side-nav-group">
+        <div class="side-nav-sec-row">
+          <a class="side-nav-sec" href="#external-integrations"><span>🔗</span><span>تكاملات خارجية</span></a>
+          <button type="button" class="side-nav-toggle" aria-expanded="false" aria-label="عرض عناوين تكاملات خارجية"><span class="chev">›</span></button>
+        </div>
+        <div class="side-nav-items" hidden>
           <a class="side-nav-item" href="#rewaa-link">رواء لينك</a>
+          <a class="side-nav-item" href="#grubtech-csm-guide">دليل عملاء Grubtech</a>
+          <a class="side-nav-item" href="#zatca-integration-guide">الربط مع هيئة الزكاة</a>
         </div>
       </div>
       <div class="side-nav-group">
@@ -1317,7 +1327,6 @@
           <button type="button" class="side-nav-toggle" aria-expanded="false" aria-label="عرض عناوين بقية المصادر المعرفية"><span class="chev">›</span></button>
         </div>
         <div class="side-nav-items" hidden>
-          <a class="side-nav-item" href="#zatca-integration-guide">الربط مع هيئة الزكاة</a>
           <a class="side-nav-item" href="#rewaa-help-center">مركز المساعدة</a>
           <a class="side-nav-item" href="#rewaa-youtube-channel">قناة رِواء على يوتيوب</a>
           <a class="side-nav-item" href="#open-cx-quick-replies">دليل الردود السريعة</a>
