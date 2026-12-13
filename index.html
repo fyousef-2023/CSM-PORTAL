@@ -262,6 +262,16 @@
     letter-spacing:.03em;margin-top:3px;direction:ltr;text-align:right;
   }
 
+  /* ===== Archived card ===== */
+  .card.archived{filter:grayscale(1);opacity:.6;}
+  .card.archived:hover{transform:none;box-shadow:var(--shadow-sm);border-color:var(--border);}
+  .card.archived .card-go{display:none;}
+  .archived-tag{
+    font-size:11px;font-weight:700;color:var(--text-faint);
+    background:var(--surface-2);border:1px solid var(--border-soft);
+    padding:3px 10px;border-radius:999px;margin-inline-end:auto;white-space:nowrap;
+  }
+
   /* ===== Customer journey (visual divider, no cards) ===== */
   .journey-flow{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:6px 0 24px;}
   .journey-step{
@@ -788,14 +798,14 @@
           <div class="card-url">fyousef-2023.github.io/RewaaLink</div>
         </a>
 
-        <a class="card" id="grubtech-csm-guide" href="https://fyousef-2023.github.io/Grubtech_CSM_Guide/" target="_blank" rel="noopener">
+        <a class="card" id="delivery-apps-referral" href="https://fyousef-2023.github.io/-/" target="_blank" rel="noopener">
           <div class="card-top">
-            <div class="card-icon">🍽️</div>
+            <div class="card-icon">🛵</div>
             <div class="card-go">افتح ↖</div>
-          <button type="button" class="card-link-btn" onclick="return copyCardLink(event,'grubtech-csm-guide')" aria-label="نسخ رابط البطاقة" title="نسخ رابط البطاقة">🔗</button></div>
-          <div class="card-title">دليل عملاء Grubtech<span class="en">Grubtech CSM Guide</span></div>
-          <div class="card-desc">دليل التعامل مع عملاء Grubtech واحتياجاتهم الخاصة — كيف تخدمهم صح.</div>
-          <div class="card-url">fyousef-2023.github.io/Grubtech_CSM_Guide</div>
+          <button type="button" class="card-link-btn" onclick="return copyCardLink(event,'delivery-apps-referral')" aria-label="نسخ رابط البطاقة" title="نسخ رابط البطاقة">🔗</button></div>
+          <div class="card-title">ربط تطبيقات التوصيل<span class="en">Delivery Apps Referral</span></div>
+          <div class="card-desc">النموذج الجديد: رِواء لا تبيع، رِواء تربط فقط. دليل إحالة التاجر لمنصة ربط التطبيقات (FeedUs أو Foodizone) من صفحة واحدة.</div>
+          <div class="card-url">fyousef-2023.github.io/-</div>
         </a>
 
         <a class="card" id="zatca-integration-guide" href="https://fyousef-2023.github.io/ZATCA-Integration-Guide/" target="_blank" rel="noopener">
@@ -921,7 +931,7 @@
           <button type="button" class="card-link-btn" onclick="return copyCardLink(event,'standard-operating-procedures')" aria-label="نسخ رابط البطاقة" title="نسخ رابط البطاقة">🔗</button></div>
           <div class="card-title">SOP — إجراءات العمل الموحّدة<span class="en">Standard Operating Procedures</span></div>
           <div class="card-desc">مرجع الحالات والإجراءات الموحّدة — كيف تتعامل مع كل سيناريو بشكل صحيح. سيتم إطلاقها قريباً.</div>
-          <div class="card-url">rewaa-cx-portal-frontend-3u9n.onrender.com/sop-builder</div>
+          <div class="card-url">rewaa-cx-portal.com/sop-builder</div>
         </a>
 
       </div>
@@ -1016,6 +1026,24 @@
           <div class="card-title">دليل الردود السريعة<span class="en">Open CX Quick Replies</span></div>
           <div class="card-desc">قائمة الردود الجاهزة (Quick Replies) المستخدمة داخل منصة Open CX لتوحيد أسلوب التواصل مع العميل.</div>
           <div class="card-url">docs.google.com/spreadsheets/d/1rnUH9_Mx…</div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- الأرشيف -->
+    <div class="row-group" id="archive">
+      <div class="row-label">الأرشيف</div>
+      <div class="grid">
+
+        <a class="card archived" id="grubtech-csm-guide" href="https://fyousef-2023.github.io/Grubtech_CSM_Guide/" target="_blank" rel="noopener">
+          <div class="card-top">
+            <div class="card-icon">🍽️</div>
+            <div class="archived-tag">مؤرشف</div>
+          <button type="button" class="card-link-btn" onclick="return copyCardLink(event,'grubtech-csm-guide')" aria-label="نسخ رابط البطاقة" title="نسخ رابط البطاقة">🔗</button></div>
+          <div class="card-title">دليل عملاء Grubtech<span class="en">Grubtech CSM Guide</span></div>
+          <div class="card-desc">دليل قديم للتعامل مع عملاء Grubtech — توقّف العمل به بعد تحوّل ربط تطبيقات التوصيل لنظام الإحالة.</div>
+          <div class="card-url">fyousef-2023.github.io/Grubtech_CSM_Guide</div>
         </a>
 
       </div>
@@ -1295,7 +1323,7 @@
         </div>
         <div class="side-nav-items" hidden>
           <a class="side-nav-item" href="#rewaa-link">رواء لينك</a>
-          <a class="side-nav-item" href="#grubtech-csm-guide">دليل عملاء Grubtech</a>
+          <a class="side-nav-item" href="#delivery-apps-referral">ربط تطبيقات التوصيل</a>
           <a class="side-nav-item" href="#zatca-integration-guide">الربط مع هيئة الزكاة</a>
           <a class="side-nav-item" href="#data-deletion-flow">مسار حذف البيانات</a>
         </div>
@@ -1341,6 +1369,15 @@
           <a class="side-nav-item" href="#rewaa-help-center">مركز المساعدة</a>
           <a class="side-nav-item" href="#rewaa-youtube-channel">قناة رِواء على يوتيوب</a>
           <a class="side-nav-item" href="#open-cx-quick-replies">دليل الردود السريعة</a>
+        </div>
+      </div>
+      <div class="side-nav-group">
+        <div class="side-nav-sec-row">
+          <a class="side-nav-sec" href="#archive"><span>📦</span><span>الأرشيف</span></a>
+          <button type="button" class="side-nav-toggle" aria-expanded="false" aria-label="عرض عناوين الأرشيف"><span class="chev">›</span></button>
+        </div>
+        <div class="side-nav-items" hidden>
+          <a class="side-nav-item" href="#grubtech-csm-guide">دليل عملاء Grubtech</a>
         </div>
       </div>
       <div class="side-nav-group">
